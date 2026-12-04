@@ -5,6 +5,7 @@ window.addEventListener("load", function() {
 	video.src = "assets/marchingband.mov";
 	video.autoplay = false;
 	video.loop = false;
+	document.getElementById("volume").innerHTML = volSlider.value + "%";
 });
 
 const playButton = document.getElementById("play");
@@ -25,6 +26,7 @@ pauseButton.addEventListener("click", function pauseVideo(){
 
 volSlider.addEventListener("input", function changeVolume(){
 	video.volume = volSlider.value / 100;
+	document.getElementById("volume").innerHTML = volSlider.value + "%";
 })
 
 const slowButton = document.getElementById("slower");
