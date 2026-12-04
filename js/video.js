@@ -5,7 +5,6 @@ window.addEventListener("load", function() {
 	video.src = "assets/marchingband.mov";
 	video.autoplay = false;
 	video.loop = false;
-	document.getElementById("volume").innerHTML = volSlider.value + "%";
 });
 
 const playButton = document.getElementById("play");
@@ -14,6 +13,7 @@ const volSlider = document.getElementById("slider");
 playButton.addEventListener("click", function playVideo(){
 	console.log("Play Video");
 	video.volume = volSlider.value / 100;
+	document.getElementById("volume").innerHTML = volSlider.value + "%";
 	video.play();
 })
 
